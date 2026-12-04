@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="7dp"
+    android:background="@drawable/widget_background">
+
+    <TextView
+        android:id="@+id/widget_day"
+        android:layout_width="match_parent"
+        android:layout_height="18dp"
+        android:gravity="center_vertical"
+        android:singleLine="true"
+        android:ellipsize="end"
+        android:text="РАСПИСАНИЕ"
+        android:textColor="#D6FF52"
+        android:textStyle="bold"
+        android:textSize="10sp" />
+    <TextView android:id="@+id/lesson_1" style="@style/WidgetLesson" />
+    <TextView android:id="@+id/lesson_2" style="@style/WidgetLesson" />
+    <TextView android:id="@+id/lesson_3" style="@style/WidgetLesson" />
+    <TextView android:id="@+id/lesson_4" style="@style/WidgetLesson" />
+    <TextView android:id="@+id/lesson_5" style="@style/WidgetLesson" />
+    <TextView android:id="@+id/lesson_6" style="@style/WidgetLesson" />
+    <TextView android:id="@+id/lesson_7" style="@style/WidgetLesson" />
+    <TextView android:id="@+id/lesson_8" style="@style/WidgetLesson" />
+</LinearLayout>
