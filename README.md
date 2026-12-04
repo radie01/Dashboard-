@@ -2,25 +2,35 @@
 
 Нативный Android App Widget на Java для Android 8.0+ (включая Android 13 / One UI 5.1).
 
-## Проект CodeAssist
-- Project name: Dashboard
+## Проект
+- Название: Dashboard
 - Package / namespace: com.radie.schooltimetable
-- Language: Java
+- Язык: Java
 - Minimum SDK: API 26
-- Target SDK: API 35 или 36
+- Target SDK: API 35
+- GitHub: https://github.com/radie01/Dashboard-
 
-## Файлы
-Код виджета: `app/src/main/java/com/radie/schooltimetable/ScheduleWidgetProvider.java`.
-Остальные XML-файлы лежат в `app/src/main/res/`, манифест — в `app/src/main/AndroidManifest.xml`.
+## Как открыть в CodeAssist
+1. Открой CodeAssist и перейди во вкладку «Исходный код» (Source Control).
+2. Войди в GitHub через экран Accounts / Sign in.
+3. Открой Clone и вставь URL: https://github.com/radie01/Dashboard-.git
+4. После клонирования открой проект Dashboard. Если CodeAssist предложит импорт Gradle-проекта — подтверди импорт.
+5. Собери APK кнопкой Build/Run и установи его на телефон.
 
-## Установка
-1. Открой проект в CodeAssist и собери APK.
-2. Установи APK на Samsung.
-3. На главном экране зажми пустое место → Виджеты → Dashboard / Расписание 11А.
-4. Добавь виджет и при необходимости измени его размер до 2×2.
+CodeAssist поддерживает Git clone, commit и push. Вкладка GitHub/Version Control также позволяет управлять удалёнными репозиториями.
+
+## Структура
+- Java: `app/src/main/java/com/radie/schooltimetable/ScheduleWidgetProvider.java`
+- XML-виджет: `app/src/main/res/layout/widget_schedule.xml`
+- Описание виджета: `app/src/main/res/xml/schedule_widget_info.xml`
+- Манифест: `app/src/main/AndroidManifest.xml`
+- Конфигурация проекта: `settings.gradle`, `build.gradle`, `app/build.gradle`
+
+## Добавление виджета
+После установки APK: удерживай пустое место на главном экране Samsung → «Виджеты» → Dashboard / Расписание 11А → добавь и измени размер на 2×2.
 
 ## Редактирование расписания
-В Java-файле отредактируй массивы SUBJECTS и ROOMS. Порядок дней: понедельник–пятница. Время уроков — массив TIMES.
+В Java-файле отредактируй массивы SUBJECTS (предметы) и ROOMS (кабинеты). Порядок дней: понедельник–пятница. Время задаётся массивом TIMES.
 
-## Важно
-Расписание переписано с присланных фотографий; сокращения сохранены максимально близко к оригиналу. Некоторые мелкие подписи на фото могут требовать ручной проверки. Android управляет фактическим интервалом фонового обновления и может обновлять виджет реже заданных 30 минут.
+## Примечание
+Расписание переписано с присланных фотографий; сокращения сохранены близко к оригиналу. Некоторые мелкие подписи могут требовать ручной проверки. Android сам управляет фактическим интервалом фонового обновления и может обновлять виджет реже заданных 30 минут.
